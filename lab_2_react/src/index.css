@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*  Темна тема для react */
+body.dark-theme {
+    background-color: #1a1a1a;
+}
+
+/*  Глобальні кольори фону та межі */
+body.dark-theme .bg-white { background-color: #2d2d2d !important; }
+body.dark-theme .bg-slate-50 { background-color: #333 !important; }
+body.dark-theme .bg-gray-100 { background-color: #1a1a1a !important; }
+body.dark-theme .bg-blue-50 { background-color: #2d2d2d !important; } /* ДОДАНО: темний фон для Key responsibilities */
+
+body.dark-theme .border-gray-200 { border-color: #444 !important; }
+body.dark-theme .border-blue-200 { border-color: #9d74ce !important; }
+body.dark-theme .border-blue-500 { border-color: #9d74ce !important; }
+
+body.dark-theme .bg-blue-600 { background-color: #3a1c61 !important; }
+
+/*  Глобальні кольори тексту */
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3 { 
+    color: #9d74ce !important; 
+}
+
+body.dark-theme p,
+body.dark-theme span,
+body.dark-theme li,
+body.dark-theme address,
+body.dark-theme label { 
+    color: #ccc !important; 
+}
+
+
+
+
+body.dark-theme header h1, 
+body.dark-theme header p,
+body.dark-theme header strong,
+body.dark-theme header h2 {
+    color: white !important;
+}
+
+
+body.dark-theme .hover\:bg-blue-50:hover {
+    background-color: #3f3f3f !important;
+}
+body.dark-theme .job:hover p,
+body.dark-theme .job:hover span {
+    color: white !important;
+}
+
+
+body.dark-theme main strong {
+    color: white !important;
+}
+
+
+body.dark-theme input,
+body.dark-theme textarea {
+    background-color: #444 !important;
+    color: white !important;
+    border-color: #666 !important;
+}
